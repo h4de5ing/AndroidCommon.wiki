@@ -1,3 +1,4 @@
+```
 /*
  * Copyright (C) 2009 The Android Open Source Project
  *
@@ -561,3 +562,4 @@ public class HanziToPinyin {
         sb.setLength(0);
     }
 }
+```
